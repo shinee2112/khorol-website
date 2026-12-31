@@ -1017,7 +1017,7 @@ function createProductCard(product, imageClass) {
   contactLink.href = `https://www.facebook.com/messages/t/100063485623798?text=${encodeURIComponent(quoteMessage)}`;
   contactLink.target = "_blank";
   contactLink.rel = "noopener noreferrer";
-  contactLink.append(document.createTextNode("ҮНИЙН САНАЛ АВАХ "));
+  contactLink.append(document.createTextNode("ҮНИЙН МЭДЭЭЛЭЛ АВАХ "));
   contactLink.append(createTextElement("span", "", "↗"));
   content.append(contactLink);
 
