@@ -30,7 +30,7 @@ if (menuToggle && mainNav) {
 
 // Reveal elements smoothly as they enter the viewport
 const revealElements = document.querySelectorAll(
-  ".section-top, .collection-card, .contact-inner"
+  ".section-top, .collection-card, .contact-inner, .trust-section .reveal"
 );
 
 if ("IntersectionObserver" in window) {
