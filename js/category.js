@@ -996,7 +996,23 @@ function createProductCard(product, imageClass) {
 
   const contactLink = document.createElement("a");
   contactLink.className = "button button-gold";
-  contactLink.href = "tel:+97699781212";
+  const productImageUrl = product.imageFile
+    ? new URL(`images/${product.imageFile}`, window.location.href).href
+    : "";
+  const quoteMessage = [
+    "Сайн байна уу? Энэ тавилгын үнийн санал авмаар байна.",
+    `Нэр: ${product.name}`,
+    product.code ? `Код: ${product.code}` : "",
+    product.price ? `Үнэ: ${product.price}` : "",
+    product.dimensions ? `Хэмжээ: ${product.dimensions}` : "",
+    product.material ? `Материал / хийц: ${product.material}` : "",
+    product.lease ? `Лизинг: ${product.lease}` : "",
+    productImageUrl ? `Зураг: ${productImageUrl}` : "",
+    `Сайтын холбоос: ${window.location.href}`
+  ].filter(Boolean).join("\\n");
+  contactLink.href = `https://www.facebook.com/messages/t/100063485623798?text=${encodeURIComponent(quoteMessage)}`;
+  contactLink.target = "_blank";
+  contactLink.rel = "noopener noreferrer";
   contactLink.append(document.createTextNode("ҮНИЙН САНАЛ АВАХ "));
   contactLink.append(createTextElement("span", "", "↗"));
   content.append(contactLink);
