@@ -1008,7 +1008,7 @@ function createProductCard(product, imageClass) {
       ? new URL(cssImageMatch[1], window.location.href).href
       : "";
   const quoteMessage = [
-    "Сайн байна уу. Энэ тавилгын үнийн санал авъя.",
+    "Сайн байна уу. Энэ тавилгын үнийн мэдээлэл авъя.",
     `Загвар: ${product.name}`,
     product.code ? `Код: ${product.code}` : "",
     product.price ? `Үнэ: ${product.price}` : "",
