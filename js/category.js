@@ -509,18 +509,6 @@ const categories = {
     image: "bathroom-image",
     products: [
       {
-        name: "Угаалтуурын доорх шүүгээ",
-        price: "950,000 ₮",
-        dimensions: "90 × 50 × 45 см",
-        material: "Чийгэнд тэсвэртэй хавтан"
-      },
-      {
-        name: "Тольтой ариун цэврийн булан",
-        price: "1,350,000 ₮",
-        dimensions: "100 × 200 см",
-        material: "Өнгөлгөө, толин фасад"
-      },
-      {
         name: "Угаалтуурын тавилга",
         code: "B9",
         price: "1,200,000 ₮",
