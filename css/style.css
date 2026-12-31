@@ -87,7 +87,7 @@ button { font: inherit; }
 .collection-card:hover .collection-image { transform: scale(1.035); filter: brightness(1.08); }
 .kitchen-image { background-image: url("../images/kitchen-golden-full.png"); }
 .collection-image.kitchen-image { background-color: #11100e; background-size: contain; background-repeat: no-repeat; border-color: #11100e; }
-.wardrobe-image { background-image: url("../images/wardrobe-golden-full.png"); }
+.wardrobe-image { background-image: url("../images/Classic%20Natural%20Wood%20Armoire%20with%20Mirrored%20Centre%20Panel.png"); }
 .collection-image.wardrobe-image { background-color: #11100e; background-size: contain; background-repeat: no-repeat; border-color: #11100e; }
 .bathroom-image { background-image: url("../images/Wooden%20Bathroom%20Vanity%20on%20Burgundy%20Background.png"); }
 .collection-image.bathroom-image { background-color: #11100e; background-size: contain; background-repeat: no-repeat; border-color: #11100e; }
