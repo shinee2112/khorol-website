@@ -976,7 +976,9 @@ function createProductCard(product, imageClass) {
 
   const content = document.createElement("div");
   content.className = "category-product-copy";
-  content.append(createTextElement("span", "category-product-tag", product.code ? `ЗАГВАР ${product.code}` : "ТҮР ЖИШЭЭ ЗАГВАР"));
+  if (product.code) {
+    content.append(createTextElement("span", "category-product-tag", `ЗАГВАР ${product.code}`));
+  }
   content.append(createTextElement("h2", "", product.name));
 
   const price = document.createElement("div");
