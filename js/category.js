@@ -1,7 +1,7 @@
 const categories = {
   kitchen: {
     title: "Гал тогооны тавилга",
-    description: "Гал тогооны захиалгат тавилгын жишээ загварууд.",
+    description: "Гал тогооны захиалгат тавилгын загварууд.",
     image: "kitchen-image",
     products: [
       {
@@ -298,7 +298,7 @@ const categories = {
   },
   wardrobe: {
     title: "Хувцасны шкаф",
-    description: "Хувцасны шкафын жишээ загварууд.",
+    description: "Хувцасны шкафын загварууд.",
     image: "wardrobe-image",
     products: [
       {
@@ -505,7 +505,7 @@ const categories = {
   },
   bathroom: {
     title: "Ариун цэврийн булан",
-    description: "Ариун цэврийн өрөөний тавилгын жишээ загварууд.",
+    description: "Ариун цэврийн өрөөний тавилгын загварууд.",
     image: "bathroom-image",
     products: [
       {
@@ -518,7 +518,7 @@ const categories = {
         name: "Тольтой ариун цэврийн булан",
         price: "1,350,000 ₮",
         dimensions: "100 × 200 см",
-        material: "Жишээ өнгөлгөө, толин фасад"
+        material: "Өнгөлгөө, толин фасад"
       },
       {
         name: "Угаалтуурын тавилга",
@@ -864,7 +864,7 @@ const categories = {
   },
   "beauty-corner": {
     title: "Гоо сайхны булан",
-    description: "Гоо сайхны булангийн жишээ загварууд.",
+    description: "Гоо сайхны булангийн загварууд.",
     image: "beauty-corner-image",
     products: [
       {
@@ -983,7 +983,7 @@ function createProductCard(product, imageClass) {
 
   const price = document.createElement("div");
   price.className = "category-product-price";
-  price.append(createTextElement("small", "", product.code ? "ҮНЭ" : "ЖИШИГ ҮНЭ"));
+  price.append(createTextElement("small", "", "ҮНЭ"));
   price.append(createTextElement("strong", "", product.price));
   if (imageClass === "low-furniture-image" || imageClass === "wardrobe-image" || imageClass === "kitchen-image" || imageClass === "bathroom-image" || imageClass === "beauty-corner-image") {
     media.append(price);
