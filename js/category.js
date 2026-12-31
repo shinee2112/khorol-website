@@ -1000,9 +1000,13 @@ function createProductCard(product, imageClass) {
 
   const contactLink = document.createElement("a");
   contactLink.className = "button button-gold";
+  const computedImage = window.getComputedStyle(image).backgroundImage;
+  const cssImageMatch = computedImage.match(/^url\(["']?(.*?)["']?\)$/);
   const productImageUrl = product.imageFile
     ? new URL(`images/${product.imageFile}`, window.location.href).href
-    : "";
+    : cssImageMatch
+      ? new URL(cssImageMatch[1], window.location.href).href
+      : "";
   const productPageUrl = new URL(window.location.href);
   if (card.id) {
     productPageUrl.hash = card.id;
