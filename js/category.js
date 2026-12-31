@@ -939,6 +939,9 @@ function createTextElement(tagName, className, text) {
 function createProductCard(product, imageClass) {
   const card = document.createElement("article");
   card.className = "category-product-card";
+  if (product.code) {
+    card.id = `product-${product.code.toLowerCase().replace(/[^a-z0-9-]/g, "-")}`;
+  }
 
   const media = document.createElement("div");
   media.className = "category-product-media";
@@ -999,13 +1002,17 @@ function createProductCard(product, imageClass) {
   const productImageUrl = product.imageFile
     ? new URL(`images/${product.imageFile}`, window.location.href).href
     : "";
+  const productPageUrl = new URL(window.location.href);
+  if (card.id) {
+    productPageUrl.hash = card.id;
+  }
   const quoteMessage = [
     "Сайн байна уу. Энэ загварыг сонирхож байна. Үнийн санал өгнө үү.",
     `Загвар: ${product.name}`,
     product.code ? `Код: ${product.code}` : "",
     product.price ? `Үнэ: ${product.price}` : "",
     productImageUrl ? `Зураг: ${productImageUrl}` : "",
-    `Холбоос: ${window.location.href}`
+    `Загварын холбоос: ${productPageUrl.href}`
   ].filter(Boolean).join("\\n");
   contactLink.href = `https://www.facebook.com/messages/t/100063485623798?text=${encodeURIComponent(quoteMessage)}`;
   contactLink.target = "_blank";
