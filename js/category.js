@@ -868,7 +868,7 @@ const categories = {
     image: "beauty-corner-image",
     products: [
       {
-        name: "Гоо сайхны ширээ",
+        name: "Гоо сайхны булан",
         code: "L5-2",
         price: "700,000 ₮",
         lease: "34,000 ₮ / сар",
@@ -878,7 +878,7 @@ const categories = {
         imageFile: "beauty-l5-2-full.png"
       },
       {
-        name: "Гоо сайхны ширээ",
+        name: "Гоо сайхны булан",
         code: "L4-2",
         price: "950,000 ₮",
         lease: "50,000 ₮ / сар",
@@ -887,7 +887,7 @@ const categories = {
         imageFile: "beauty-l4-2-full.png"
       },
       {
-        name: "Гоо сайхны ширээ",
+        name: "Гоо сайхны булан",
         code: "L3-5",
         price: "600,000 ₮",
         lease: "25,000 ₮ / сар",
@@ -896,7 +896,7 @@ const categories = {
         imageFile: "beauty-l3-5-full.png"
       },
       {
-        name: "Гоо сайхны ширээ",
+        name: "Гоо сайхны булан",
         code: "L3-3",
         price: "950,000 ₮",
         lease: "46,000 ₮ / сар",
@@ -905,7 +905,7 @@ const categories = {
         imageFile: "beauty-l3-3-full.png"
       },
       {
-        name: "Гоо сайхны ширээ",
+        name: "Гоо сайхны булан",
         code: "L3",
         price: "850,000 ₮",
         lease: "41,000 ₮ / сар",
@@ -914,7 +914,7 @@ const categories = {
         imageFile: "beauty-l3-full.png"
       },
       {
-        name: "Гоо сайхны ширээ",
+        name: "Гоо сайхны булан",
         code: "L2",
         price: "700,000 ₮",
         lease: "34,000 ₮ / сар",
