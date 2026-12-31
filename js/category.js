@@ -1000,15 +1000,12 @@ function createProductCard(product, imageClass) {
     ? new URL(`images/${product.imageFile}`, window.location.href).href
     : "";
   const quoteMessage = [
-    "Сайн байна уу? Энэ тавилгын үнийн санал авмаар байна.",
-    `Нэр: ${product.name}`,
+    "Сайн байна уу. Энэ загварыг сонирхож байна. Үнийн санал өгнө үү.",
+    `Загвар: ${product.name}`,
     product.code ? `Код: ${product.code}` : "",
     product.price ? `Үнэ: ${product.price}` : "",
-    product.dimensions ? `Хэмжээ: ${product.dimensions}` : "",
-    product.material ? `Материал / хийц: ${product.material}` : "",
-    product.lease ? `Лизинг: ${product.lease}` : "",
     productImageUrl ? `Зураг: ${productImageUrl}` : "",
-    `Сайтын холбоос: ${window.location.href}`
+    `Холбоос: ${window.location.href}`
   ].filter(Boolean).join("\\n");
   contactLink.href = `https://www.facebook.com/messages/t/100063485623798?text=${encodeURIComponent(quoteMessage)}`;
   contactLink.target = "_blank";
