@@ -667,7 +667,7 @@ const categories = {
     image: "low-furniture-image",
     products: [
       {
-        name: "Цахилгаан зуухтай мөлхөө тавилга",
+        name: "Мөлхөө тавилга",
         code: "M13-2",
         price: "2,800,000 ₮",
         lease: "134,000 ₮ / сар",
@@ -676,7 +676,7 @@ const categories = {
         imageClass: "product-m13-2-image"
       },
       {
-        name: "Модон ТВ тавилга",
+        name: "Мөлхөө тавилга",
         code: "M10-3",
         price: "1,300,000 ₮",
         lease: "63,000 ₮ / сар",
@@ -684,7 +684,7 @@ const categories = {
         imageClass: "product-m10-3-image"
       },
       {
-        name: "Модон ханын иж бүрдэл",
+        name: "Мөлхөө тавилга",
         code: "M19",
         price: "1,500,000 ₮",
         lease: "75,000 ₮ / сар",
@@ -693,7 +693,7 @@ const categories = {
         imageClass: "product-m19-image"
       },
       {
-        name: "Мөлхөө ханын иж бүрдэл",
+        name: "Мөлхөө тавилга",
         code: "M2",
         price: "1,200,000 ₮",
         dimensions: "260 × 145 × 50 см",
@@ -702,7 +702,7 @@ const categories = {
         imageFile: "low-furniture-m2.jpg"
       },
       {
-        name: "Модон ТВ тавилга",
+        name: "Мөлхөө тавилга",
         code: "M10",
         price: "1,200,000 ₮",
         lease: "50,000 ₮ / сар",
@@ -712,7 +712,7 @@ const categories = {
         imageFile: "low-furniture-m10.jpg"
       },
       {
-        name: "Модон ханын иж бүрдэл",
+        name: "Мөлхөө тавилга",
         code: "M16",
         price: "1,500,000 ₮",
         lease: "75,000 ₮ / сар",
@@ -721,7 +721,7 @@ const categories = {
         imageFile: "low-furniture-m16.jpg"
       },
       {
-        name: "Модон ханын иж бүрдэл",
+        name: "Мөлхөө тавилга",
         code: "M15-2",
         price: "2,200,000 ₮",
         lease: "110,000 ₮ / сар",
@@ -730,7 +730,7 @@ const categories = {
         imageFile: "low-furniture-m15-2.jpg"
       },
       {
-        name: "Модон ханын иж бүрдэл",
+        name: "Мөлхөө тавилга",
         code: "M12-2",
         price: "1,450,000 ₮",
         lease: "60,000 ₮ / сар",
@@ -739,7 +739,7 @@ const categories = {
         imageFile: "low-furniture-m12-2.jpg"
       },
       {
-        name: "Модон ТВ тавилга",
+        name: "Мөлхөө тавилга",
         code: "M5",
         price: "1,250,000 ₮",
         lease: "53,000 ₮ / сар",
@@ -748,7 +748,7 @@ const categories = {
         imageFile: "low-furniture-m5.jpg"
       },
       {
-        name: "Модон ханын иж бүрдэл",
+        name: "Мөлхөө тавилга",
         code: "M9",
         price: "1,300,000 ₮",
         lease: "63,000 ₮ / сар",
@@ -757,7 +757,7 @@ const categories = {
         imageFile: "low-furniture-m9.jpg"
       },
       {
-        name: "Модон ханын иж бүрдэл",
+        name: "Мөлхөө тавилга",
         code: "M11-4",
         price: "1,700,000 ₮",
         lease: "71,000 ₮ / сар",
@@ -766,7 +766,7 @@ const categories = {
         imageFile: "low-furniture-m11-4.jpg"
       },
       {
-        name: "Цахилгаан зуухтай мөлхөө тавилга",
+        name: "Мөлхөө тавилга",
         code: "M8-2",
         price: "2,800,000 ₮",
         lease: "134,000 ₮ / сар",
@@ -775,7 +775,7 @@ const categories = {
         imageFile: "low-furniture-m8-2.jpg"
       },
       {
-        name: "Цэнхэр цахилгаан зуухтай мөлхөө тавилга",
+        name: "Мөлхөө тавилга",
         code: "M8-3",
         price: "2,800,000 ₮",
         lease: "134,000 ₮ / сар",
@@ -784,7 +784,7 @@ const categories = {
         imageFile: "low-furniture-m8-3.jpg"
       },
       {
-        name: "Модон ТВ тавилга",
+        name: "Мөлхөө тавилга",
         code: "M10-2",
         price: "1,300,000 ₮",
         lease: "63,000 ₮ / сар",
@@ -793,7 +793,7 @@ const categories = {
         imageFile: "low-furniture-m10-2.jpg"
       },
       {
-        name: "Модон ханын иж бүрдэл",
+        name: "Мөлхөө тавилга",
         code: "M9-2",
         price: "1,400,000 ₮",
         lease: "68,000 ₮ / сар",
@@ -802,7 +802,7 @@ const categories = {
         imageFile: "low-furniture-m9-2.jpg"
       },
       {
-        name: "Модон ханын иж бүрдэл",
+        name: "Мөлхөө тавилга",
         code: "M5-2",
         price: "1,350,000 ₮",
         lease: "65,000 ₮ / сар",
@@ -811,7 +811,7 @@ const categories = {
         imageFile: "low-furniture-m5-2.jpg"
       },
       {
-        name: "Модон ханын иж бүрдэл",
+        name: "Мөлхөө тавилга",
         code: "M1-2",
         price: "1,400,000 ₮",
         lease: "68,000 ₮ / сар",
@@ -820,7 +820,7 @@ const categories = {
         imageFile: "low-furniture-m1-2.jpg"
       },
       {
-        name: "Модон ханын иж бүрдэл",
+        name: "Мөлхөө тавилга",
         code: "M3",
         price: "1,100,000 ₮",
         lease: "53,200 ₮ / сар",
@@ -829,7 +829,7 @@ const categories = {
         imageFile: "low-furniture-m3.jpg"
       },
       {
-        name: "Модон ханын иж бүрдэл",
+        name: "Мөлхөө тавилга",
         code: "M1",
         price: "1,300,000 ₮",
         lease: "65,000 ₮ / сар",
@@ -839,7 +839,7 @@ const categories = {
         imageFile: "low-furniture-m1.jpg"
       },
       {
-        name: "Модон ханын иж бүрдэл (өөр зураг)",
+        name: "Мөлхөө тавилга",
         code: "M1",
         price: "1,300,000 ₮",
         lease: "65,000 ₮ / сар",
