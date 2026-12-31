@@ -93,7 +93,7 @@ button { font: inherit; }
 .collection-image.bathroom-image { background-color: #11100e; background-size: contain; background-repeat: no-repeat; border-color: #11100e; }
 .low-furniture-image { background-image: url("../images/low-furniture-golden-cabinet-full.png"); }
 .collection-image.low-furniture-image { background-color: #11100e; background-size: contain; background-repeat: no-repeat; border-color: #11100e; }
-.beauty-corner-image { background-image: url("../images/beauty-golden-full.png"); }
+.beauty-corner-image { background-image: url("../images/Ornate%20Natural%20Wood%20Vanity%20Dresser.png"); }
 .collection-image.beauty-corner-image { background-color: #11100e; background-size: contain; background-repeat: no-repeat; border-color: #11100e; }
 .image-arrow { position: absolute; right: 17px; bottom: 17px; width: 34px; height: 34px; display: grid; place-items: center; background: var(--gold); color: #17130d; border-radius: 50%; opacity: 0; transform: translateY(7px); transition: .35s; }
 .collection-card:hover .image-arrow { opacity: 1; transform: translateY(0); }
