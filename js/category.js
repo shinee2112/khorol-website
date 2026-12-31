@@ -673,7 +673,8 @@ const categories = {
         lease: "134,000 ₮ / сар",
         dimensions: "280 × 145 × 40 см",
         material: "100% цэвэр модон хийц",
-        imageClass: "product-m13-2-image"
+        imageClass: "product-m13-2-image",
+        imageFile: "low-furniture-m13-2.jpg"
       },
       {
         name: "Мөлхөө тавилга",
